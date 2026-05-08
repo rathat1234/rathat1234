@@ -20,6 +20,9 @@ C++과 렌더링 파이프라인에 관심이 많습니다.
 - Shadow Mapping, PBR Cook-Torrance BRDF 구현
 - **SetPixel 대비 1,000배 이상 성능 향상** (0.3 → 300+ FPS)
 
-## 📊 GitHub Stats
+### [Physics Demo](https://github.com/rathat1234/PhysicsDemo)
+> GPU나 물리 엔진 없이 CPU만으로 2D 물리 시뮬레이션 직접 구현
 
-![Stats](https://github-readme-stats.vercel.app/api?username=rathat1234&show_icons=true&theme=dark)
+- 원형 충돌 감지 (거리 기반) + 법선 벡터 충돌 반응
+- 중력, 에너지 감쇠, 바닥 마찰력 구현
+- 겹침 해소 알고리즘으로 안정적인 시뮬레이션
