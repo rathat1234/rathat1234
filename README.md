@@ -27,7 +27,7 @@ C++과 렌더링 파이프라인에 관심이 많습니다.
 - 중력, 에너지 감쇠, 바닥 마찰력 구현
 - 겹침 해소 알고리즘으로 안정적인 시뮬레이션
 
-### [Pill-Detection-System]https://github.com/rathat1234/Pill-Detection-System
+### [Pill-Detection-System](https://github.com/rathat1234/Pill-Detection-System)
 > 데이터 셋을 만들어 GPU 를 이용하여 학습 및 객체 판별 직접 구현
 
 - YOLO 를 이용하여 이미지 라벨링 및 데이터 학습
