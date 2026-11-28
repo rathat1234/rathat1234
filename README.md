@@ -28,6 +28,4 @@ C/C++로 임베디드 소프트웨어를 공부하고 있습니다. STM32로 센
 ## 실습 기록
 
 - [dev-learning-log](https://github.com/rathat1234/dev-learning-log) — 리눅스 문자 디바이스 드라이버를 공부하며 정리한 노트와 C로 만든 원형 버퍼, 디바운싱 코드
-- [led](https://github.com/rathat1234/led) — STM32 타이머로 LED를 제어하고 DHT11에서 읽은 온습도를 LCD에 표시하는 실습
-- [C_basic](https://github.com/rathat1234/C_basic) — Windows에서 UART로 받은 명령을 처리하는 C 프로그램
 - [SoftwareRenderer](https://github.com/rathat1234/SoftwareRenderer) — C++로 만든 CPU 렌더러. 화면을 타일로 나눠 여러 스레드에서 처리하고 픽셀 계산에는 SSE2를 썼습니다.
